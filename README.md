@@ -22,7 +22,7 @@ because upstream warns the AppImage can crash on Wayland; override it with
 
 ## What it does *not* do
 
-Unlike the UT4 launcher flake, this one does **not** install Wine or DXVK and
+Unlike the [UT4 launcher flake](https://github.com/sircam-html/utx-launcher), this one does **not** install Wine or DXVK and
 does **not** touch `~/.local/share/ut4-wine-*`. BlightedLauncher finds your
 Steam install and Proton build itself, then starts the patched game under
 Proton inside its own `bwrap` sandbox. Proton supplies DXVK; the UT4
